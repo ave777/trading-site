@@ -6,9 +6,9 @@ import ButtonCard from "./ButtonCard";
 
 export default function Hero() {
   return (
-    <section className="relative max-w-7xl mx-auto px-6 py-10 lg:py-24">
+    <section className="relative max-w-7xl mx-auto px-5 py-10 lg:py-24">
 
-      <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center">
 
         {/* Фото */}
         <FadeIn>
@@ -25,20 +25,23 @@ export default function Hero() {
                 priority
                 className="
                   relative
-                  w-[260px]
-                  sm:w-[330px]
+                  w-[220px]
+                  sm:w-[300px]
+                  md:w-[360px]
                   lg:w-[450px]
                   h-auto
                   rounded-[30px]
                   border
                   border-yellow-500/30
+                  shadow-[0_0_60px_rgba(255,200,0,.15)]
                 "
               />
+
             </div>
           </div>
         </FadeIn>
 
-        {/* Правая часть */}
+        {/* Контент */}
         <FadeIn>
           <div className="text-center lg:text-left">
 
@@ -47,14 +50,14 @@ export default function Hero() {
             </div>
 
             <h1 className="
+              text-3xl
+              sm:text-5xl
+              lg:text-7xl
               font-black
               leading-none
               mb-6
-              text-4xl
-              sm:text-5xl
-              lg:text-7xl
             ">
-              ТРЕЙДИНГ-
+              ТРЕЙДИНГ
               <br />
               КАНАЛ
             </h1>
@@ -67,16 +70,16 @@ export default function Hero() {
               leading-8
               mb-10
             ">
-              Получай торговые сигналы,
+              Бесплатные сигналы.
               <br />
-              аналитику рынка и идеи
+              Аналитика рынка.
               <br />
-              каждый день.
+              Более <span className="text-yellow-400 font-bold">70%+</span> успешных сделок.
             </p>
 
             <div className="grid grid-cols-2 gap-4 mb-10">
 
-              <div className="rounded-2xl border border-yellow-500/20 bg-white/5 p-5">
+              <div className="rounded-2xl border border-yellow-500/20 bg-white/5 p-5 backdrop-blur-md">
                 <div className="text-2xl font-bold text-yellow-400">
                   24/7
                 </div>
@@ -85,7 +88,7 @@ export default function Hero() {
                 </div>
               </div>
 
-              <div className="rounded-2xl border border-yellow-500/20 bg-white/5 p-5">
+              <div className="rounded-2xl border border-yellow-500/20 bg-white/5 p-5 backdrop-blur-md">
                 <div className="text-2xl font-bold text-yellow-400">
                   70%+
                 </div>
@@ -99,20 +102,20 @@ export default function Hero() {
             <div className="space-y-4">
 
               <ButtonCard
-                title="МОЙ TELEGRAM-КАНАЛ"
                 icon="📲"
+                title="МОЙ TELEGRAM-КАНАЛ"
                 href="https://t.me/sefxver"
               />
 
               <ButtonCard
-                title="БЕСПЛАТНЫЙ ПРЕМИУМ-КАНАЛ"
                 icon="⭐"
+                title="БЕСПЛАТНЫЙ ПРЕМИУМ-КАНАЛ"
                 href="https://t.me/tradamr_chbot"
               />
 
               <ButtonCard
-                title="БРОКЕР"
                 icon="💹"
+                title="БРОКЕР"
                 href="https://portal.fortuneprime.com/getview?view=register&token=0xS50D"
               />
 
